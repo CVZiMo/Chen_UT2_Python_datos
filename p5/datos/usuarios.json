@@ -1,0 +1,26 @@
+[
+    {
+        "nombre": "Inés Ejemplo",
+        "departamento": "Sistemas",
+        "correo": "ines@example.invalid",
+        "activo": true
+    },
+    {
+        "nombre": "Mario Prueba",
+        "departamento": "Ventas",
+        "correo": "mario@example.invalid",
+        "activo": true
+    },
+    {
+        "nombre": "Lucía Demo",
+        "departamento": "Administración",
+        "correo": "lucia@example.invalid",
+        "activo": false
+    },
+    {
+        "nombre": "Noé Muestra",
+        "departamento": "Sistemas",
+        "correo": "noe@example.invalid",
+        "activo": true
+    }
+]

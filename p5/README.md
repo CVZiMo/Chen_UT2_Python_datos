@@ -48,6 +48,21 @@ Desde la raíz del proyecto, ejecútalo así:
 python .\ejercicios\Bloque04_gestion_equipos.py
 ```
 
+## Usuarios y JSON (Bloque 5)
+
+El ejercicio `ejercicios/Bloque05_usuarios_json.py` lee `datos/usuarios.json` y
+muestra los usuarios activos. Permite añadir otro usuario conservando el formato
+JSON legible, convierte `datos/equipos.csv` en `inventario.json` con `ram` y
+`precio` numéricos, y consulta usuarios de JSONPlaceholder. Si la API no está
+disponible, utiliza `datos/usuarios_api_respaldo.json`. Antes de escribir el
+inventario valida las filas del CSV y avisa si encuentra datos malformados.
+
+Desde la raíz del proyecto, ejecútalo así:
+
+```powershell
+python .\ejercicios\Bloque05_usuarios_json.py
+```
+
 ## Requisitos
 
 - Python 3.11 o superior.

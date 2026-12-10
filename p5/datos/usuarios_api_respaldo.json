@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Alicia Ejemplo",
+        "email": "alicia@example.invalid",
+        "address": {
+            "city": "Ciudad de Prueba"
+        }
+    },
+    {
+        "name": "Bruno Demo",
+        "email": "bruno@example.invalid",
+        "address": {
+            "city": "Villa Ficticia"
+        }
+    }
+]
