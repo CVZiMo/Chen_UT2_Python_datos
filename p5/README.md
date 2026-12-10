@@ -24,6 +24,16 @@ p5/
 
 El programa principal se puede crear en la raíz del proyecto como `main.py`. Desde ahí se podrán leer los datos de `datos/equipos.csv`, transformarlos y mostrar o guardar los resultados. La carpeta `resultados/` está pensada para los archivos generados y no se incluye en el control de versiones.
 
+## Explorador de archivos
+
+El ejercicio `ejercicios/explorador_archivos.py` comprueba la carpeta `datos/`, muestra sus archivos y tamaños, e invita a filtrar por `.csv` o `.json`. Usa `BASE_DIR` para localizar el proyecto desde el propio archivo, así que también puede ejecutarse desde otra carpeta indicando la ruta del script.
+
+Desde la raíz del proyecto, ejecútalo así:
+
+```powershell
+python .\ejercicios\explorador_archivos.py
+```
+
 ## Requisitos
 
 - Python 3.11 o superior.
