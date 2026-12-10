@@ -9,3 +9,4 @@
 - Si pido una explicación o ayuda conceptual, explica primero y usa ejemplos breves; no la solución completa salvo que la pida. Si solicito implementar o corregir código, realiza el cambio pedido y resume lo importante.
 - Sigue la estructura del proyecto: archivos de entrada en 'datos/' y archivos generados en 'resultados/'. Ten en cuenta que los ejercicios se ejecutan desde la carpeta raiz como indica el README.
 - Siempre añade comentarios para explicar cada línea, incluso una leyendo al final para conceptos o tecnicismos que ayuden a alguien que aún está aprendiendo pyhton y no tiene buena lógica de programación el entender conceptos.
+- En este repositorio, limita el trabajo a la carpeta `p5/`. Ignora las demás carpetas del repositorio, que se subieron por error, salvo que el usuario indique expresamente lo contrario.
