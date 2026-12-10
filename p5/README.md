@@ -24,14 +24,28 @@ p5/
 
 El programa principal se puede crear en la raíz del proyecto como `main.py`. Desde ahí se podrán leer los datos de `datos/equipos.csv`, transformarlos y mostrar o guardar los resultados. La carpeta `resultados/` está pensada para los archivos generados y no se incluye en el control de versiones.
 
-## Explorador de archivos
+## Explorador de archivos (Bloque 1)
 
-El ejercicio `ejercicios/explorador_archivos.py` comprueba la carpeta `datos/`, muestra sus archivos y tamaños, e invita a filtrar por `.csv` o `.json`. Usa `BASE_DIR` para localizar el proyecto desde el propio archivo, así que también puede ejecutarse desde otra carpeta indicando la ruta del script.
+El ejercicio `ejercicios/Bloque01_explorador_archivos.py` comprueba la carpeta `datos/`, muestra sus archivos y tamaños, e invita a filtrar por `.csv` o `.json`. Usa `BASE_DIR` para localizar el proyecto desde el propio archivo, así que también puede ejecutarse desde otra carpeta indicando la ruta del script.
 
 Desde la raíz del proyecto, ejecútalo así:
 
 ```powershell
-python .\ejercicios\explorador_archivos.py
+python .\ejercicios\Bloque01_explorador_archivos.py
+```
+
+## Gestión de equipos CSV (Bloque 4)
+
+El ejercicio `ejercicios/Bloque04_gestion_equipos.py` lee `datos/equipos.csv` con
+`DictReader`, muestra los equipos disponibles y los que superan los 500 €, y calcula
+el valor total. Los precios vacíos o no numéricos se notifican y no se incluyen en
+los cálculos. También permite añadir equipos con `DictWriter` en modo append,
+validando el precio y que el código no esté repetido, y buscar por código.
+
+Desde la raíz del proyecto, ejecútalo así:
+
+```powershell
+python .\ejercicios\Bloque04_gestion_equipos.py
 ```
 
 ## Requisitos
