@@ -1,0 +1,11 @@
+- Responde siempre en español.
+- Usa Python 3.11+, pathlib (no os.path) y open(..., encoding='utf-8').
+- Si pido ayuda, explica primero; no escribas el programa completo.
+- No uses conceptos que no se hayan visto en clase salvo que lo indique.
+- Nunca incluyas claves, tokens ni datos personales en el código.
+- En ejemplos, usa datos ficticios.
+- Valida los cambios con las comprobaciones pertinentes del proyecto y comunica qué ejecutaste. No ocultes errores ni descartes datos invalidos en silencio.
+- Antes de cambiar codigo, revisa el ejercicio y la documentación relacionados. Haz cambios pequeños y conserva el estilo sencillo del proyecto; no modifiques datos de entrada de resultados generados salvo que lo solicite.
+- Si pido una explicación o ayuda conceptual, explica primero y usa ejemplos breves; no la solución completa salvo que la pida. Si solicito implementar o corregir código, realiza el cambio pedido y resume lo importante.
+- Sigue la estructura del proyecto: archivos de entrada en 'datos/' y archivos generados en 'resultados/'. Ten en cuenta que los ejercicios se ejecutan desde la carpeta raiz como indica el README.
+- Siempre añade comentarios para explicar cada línea, incluso una leyendo al final para conceptos o tecnicismos que ayuden a alguien que aún está aprendiendo pyhton y no tiene buena lógica de programación el entender conceptos.
