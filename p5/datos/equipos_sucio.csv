@@ -1,0 +1,8 @@
+codigo,dispositivo,marca,modelo,ram,precio,departamento,estado
+S01,Portátil," len ovo ",ThinkPad E14,16,650,Sistemas,Disponible
+S02,Sobremesa," h P ",ProDesk 400,32,850,Sistemas,En uso
+S01,Portátil," len ovo ",ThinkPad E14,16,650,Sistemas,Disponible
+S03,Portátil," Dell ",Latitude 5440,16,,Ventas,Disponible
+,Sobremesa,Asus,ExpertBook B1,8,540,Administración,En uso
+S04,Sobremesa,"d ELL",OptiPlex 7010,16,precio,Administración,Disponible
+S05,Portátil,ASUS,ZenBook,8,420,,Disponible

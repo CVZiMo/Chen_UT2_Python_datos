@@ -63,6 +63,38 @@ Desde la raíz del proyecto, ejecútalo así:
 python .\ejercicios\Bloque05_usuarios_json.py
 ```
 
+## Análisis con pandas (Bloque 6)
+
+`ejercicios/Bloque06_analisis_equipos.py` muestra un resumen de `datos/equipos.csv`,
+calcula precios con IVA y exporta los usuarios activos. Los archivos generados se
+guardan en `resultados/`. Si el CSV contiene filas con campos extra, avisa y las
+omite del análisis.
+
+```powershell
+python .\ejercicios\Bloque06_analisis_equipos.py
+```
+
+## Inventario Excel (Bloque 7)
+
+`ejercicios/Bloque07_inventario_excel.py` filtra los equipos disponibles de
+`datos/inventario.xlsx`, calcula su valor total y genera
+`resultados/informe.xlsx` con las hojas `Inventario` y `Resumen`.
+
+```powershell
+python .\ejercicios\Bloque07_inventario_excel.py
+```
+
+## Limpieza de datos (Bloque 8)
+
+`ejercicios/Bloque08_limpieza_equipos.py` cuenta valores duplicados y nulos,
+normaliza las marcas, convierte los precios y genera `resultados/equipos_limpio.csv`
+y `resultados/incidencias.csv`. Conserva solo la primera copia de una fila duplicada
+exacta y registra esa eliminación en el informe de incidencias.
+
+```powershell
+python .\ejercicios\Bloque08_limpieza_equipos.py
+```
+
 ## Requisitos
 
 - Python 3.11 o superior.
@@ -101,7 +133,7 @@ Abre PowerShell en la carpeta del proyecto y sigue estos pasos:
    python -m pip install -r requirements.txt
    ```
 
-   El archivo está vacío por ahora, así que actualmente no hay paquetes adicionales que instalar.
+   Se instalan `pandas` y `openpyxl`, necesarios para los ejercicios de análisis y Excel.
 
 4. **Ejecuta el programa** desde la raíz del proyecto:
 
