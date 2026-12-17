@@ -79,9 +79,10 @@ def limpiar_equipos() -> tuple[pd.DataFrame, pd.DataFrame]:
         # Un precio vacío o no numérico impide calcular el valor del equipo.
         precio_convertido = equipo["precio"]
         if pd.isna(precio_convertido):
-            if pd.isna(precio_original.loc[indice]) or not str(
-                precio_original.loc[indice]
-            ).strip():
+            if (
+                pd.isna(precio_original.loc[indice])
+                or not str(precio_original.loc[indice]).strip()
+            ):
                 motivos.append("precio vacío")
             else:
                 motivos.append("precio no numérico")
