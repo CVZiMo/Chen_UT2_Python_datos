@@ -95,6 +95,17 @@ exacta y registra esa eliminación en el informe de incidencias.
 python .\ejercicios\Bloque08_limpieza_equipos.py
 ```
 
+## Consultas y resúmenes (Bloque 9)
+
+`ejercicios/Bloque09_resumen_equipos.py` permite consultar equipos por marca y RAM,
+ordena la unión de esos resultados para mostrar los tres más caros y calcula
+resúmenes por departamento, marca y estado. Exporta cada resumen a CSV y todas
+las tablas a hojas separadas de `resultados/resumen_bloque09.xlsx`.
+
+```powershell
+python .\ejercicios\Bloque09_resumen_equipos.py
+```
+
 ## Requisitos
 
 - Python 3.11 o superior.
