@@ -1,5 +1,6 @@
 # Importamos warnings para capturar y mostrar las filas malformadas que pandas omite.
 import warnings
+
 # Importamos Path para construir rutas desde la ubicación de este ejercicio.
 from pathlib import Path
 

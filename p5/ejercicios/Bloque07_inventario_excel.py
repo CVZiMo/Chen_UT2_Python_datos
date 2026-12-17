@@ -3,6 +3,7 @@ from pathlib import Path
 
 # Importamos pandas para leer el libro y preparar sus tablas.
 import pandas as pd
+
 # Importamos estilos de openpyxl para dar formato al informe.
 from openpyxl.styles import Font, PatternFill
 

@@ -1,12 +1,14 @@
 # Importamos Path para construir rutas desde la ubicación de este ejercicio.
 from pathlib import Path
 
-# Importamos estilos de openpyxl para dar formato al libro Excel.
-from openpyxl.styles import Font, PatternFill
 # Importamos pandas para filtrar, agrupar y exportar los equipos.
 import pandas as pd
+
 # Reutilizamos la lectura y validación del CSV del Bloque 6.
 from Bloque06_analisis_equipos import convertir_columna_numerica, leer_equipos
+
+# Importamos estilos de openpyxl para dar formato al libro Excel.
+from openpyxl.styles import Font, PatternFill
 
 # Calculamos la carpeta raíz del proyecto desde ejercicios/.
 BASE_DIR = Path(__file__).resolve().parent.parent
